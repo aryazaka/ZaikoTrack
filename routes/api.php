@@ -27,5 +27,7 @@ use App\Http\Controllers\API\{
 Route::get('/inventaris', [InventarisApiController::class, 'index']);
 Route::put('/inventaris/{id}/kondisi', [InventarisApiController::class, 'updateKondisi']);
 Route::get('/barang', [BarangApiController::class, 'index']);
+Route::get('/barang-pusat/{kodeUnik}', [BarangApiController::class, 'fetchFromPusat']);
+Route::get('/monitor-barang-pusat', [BarangApiController::class, 'monitorBarangPusat']);
 Route::get('/jenis-barang', [JenisBarangApiController::class, 'index']);
 

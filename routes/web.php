@@ -65,6 +65,8 @@ Route::get('/barang/exportalat', [App\Http\Controllers\BarangController::class, 
 Route::get('/barang/exportbahan', [App\Http\Controllers\BarangController::class, 'exportBahan'])->name('barang.exportBahan');
 Route::post('/barang/print', [App\Http\Controllers\BarangController::class, 'selectPrint'])->name('barang.selectPrint');
 Route::get('/barang/print/{id_barang}', [App\Http\Controllers\BarangController::class, 'print'])->name('barang.print');
+Route::get('/barang/scan-from-pusat', [App\Http\Controllers\BarangController::class, 'scanFromPusat'])->name('barang.scanFromPusat');
+Route::post('/barang/store-from-pusat', [App\Http\Controllers\BarangController::class, 'storeFromPusat'])->name('barang.storeFromPusat');
 
 Route::get('/pembelian', [App\Http\Controllers\PembelianController::class, 'index'])->name('pembelian.index');
 Route::post('/pembelian', [App\Http\Controllers\PembelianController::class, 'store'])->name('pembelian.store');

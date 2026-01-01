@@ -53,6 +53,17 @@
                     <span class="nav-link-text ms-1">Pembelian</span>
                 </a>
             </li>
+         
+            <li class="nav-item">
+                <a class="nav-link {{ Request::routeIs('barang.scan') ? 'active' : '' }} "
+                    href="{{route('barang.scanFromPusat')}}">
+                    <div
+                        class="icon icon-shape icon-sm border-radius-md text-center me-2 d-flex align-items-center justify-content-center">
+                        <i class="fa-solid fa-qrcode text-success text-sm opacity-10"></i>
+                    </div>
+                    <span class="nav-link-text ms-1">Input Barang dari Pusat</span>
+                </a>
+            </li>
             @endcan
 
             @can('isKabeng')
